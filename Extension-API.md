@@ -11,12 +11,12 @@ There are 2 optional lifecycle hooks for an extension
 - onStopped
 
 ### onStarted
-```onStarted``` hook is invoked after moosync's [extension host](/wiki/extensions#extension-host) has started or after the extension has been installed.  
+```onStarted``` hook is invoked after moosync's [extension host](https://github.com/Moosync/Moosync/wiki/extensions#extension-host) has started or after the extension has been installed.  
 This method only signifies that your extension can now communicate with moosync.  
 It is recommended to initialize your custom code in this method.
 
 ### onStopped
-```onStopped``` hook is invoked after moosync's [extension host](/wiki/extensions#extension-host) has stopped or after the extension has been uninstalled.  
+```onStopped``` hook is invoked after moosync's [extension host](https://github.com/Moosync/Moosync/wiki/extensions#extension-host) has stopped or after the extension has been uninstalled.  
 It is recommended to destroy all objects and stop all tasks in this method.
 
 
