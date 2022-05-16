@@ -3,6 +3,7 @@
 - [Welcome to Moosync Wiki](https://github.com/Moosync/Moosync/wiki/)
   - [Features](https://github.com/Moosync/Moosync/wiki/#features)
   - [Download latest release](https://github.com/Moosync/Moosync/wiki/#download-latest-release)
+  - [Known bugs](https://github.com/Moosync/Moosync/wiki/#known-bugs)
 - [3rd party integrations](https://github.com/Moosync/Moosync/wiki/integrations)
   - [Enabling Spotify integration](https://github.com/Moosync/Moosync/wiki/integrations#enabling-spotify-integration)
   - [Discord integration](https://github.com/Moosync/Moosync/wiki/integrations#discord-integration)
